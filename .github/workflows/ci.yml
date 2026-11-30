@@ -11,5 +11,5 @@ permissions:
 
 jobs:
   ci:
-    uses: oleiade/ci/.github/workflows/rust.yml@main
+    uses: oleiade/ci/.github/workflows/rust.yml@v1.0.0
     secrets: inherit
