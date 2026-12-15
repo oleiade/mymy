@@ -5,7 +5,6 @@ edition = "2024"
 authors = ["Théo Crevon <theo@crevon.me>"]
 description = "Access the most common information about your system using a single command"
 readme = "README.md"
-homepage = "https://github.com/oleiade/mymy"
 repository = "https://github.com/oleiade/mymy"
 keywords = ["cli", "network", "time"]
 categories = ["command-line-utilities"]
